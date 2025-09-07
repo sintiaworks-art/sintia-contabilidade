@@ -1,0 +1,5 @@
+{
+  "projectId": "contab-app",
+  "orgId": "default-org",
+  "settings": { "framework": "nextjs" }
+}
