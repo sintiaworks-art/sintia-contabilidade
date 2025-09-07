@@ -1,28 +1,27 @@
-# Contab App com CRUD e Deploy Vercel
+# Contab Full App
 
-Este pacote inclui:
-- CRUD de **Clientes** e **Plano de Contas**
-- Dashboard inicial (Receitas/Despesas)
-- API simples em memória (para prototipar)
-- Configuração `.vercel/project.json` para deploy rápido
+Este é um app web de contabilidade completo (Next.js + Prisma + CRUD).
 
-## Como rodar localmente
+Inclui:
+- Dashboard com receitas/despesas
+- CRUD de Clientes
+- CRUD de Plano de Contas
+- API integrada com Prisma
+- Configuração para deploy automático na Vercel
+
+## Rodar local
 ```bash
 npm install
 npx prisma db push
 npm run dev
 ```
 
-Acesse [http://localhost:3000](http://localhost:3000).
-
 ## Deploy na Vercel
-1. Crie um repositório no GitHub e envie este código.
-2. Acesse [https://vercel.com/import](https://vercel.com/import) e conecte ao repo.
-3. Configure variáveis no painel da Vercel:
+1. Suba para um repositório GitHub.
+2. Importe no painel da Vercel.
+3. Configure variáveis:
    - `DATABASE_URL`
    - `NEXTAUTH_SECRET`
    - `GITHUB_ID`
    - `GITHUB_SECRET`
-4. Deploy sai automático ao dar push no GitHub.
-
-Depois do deploy, seu app ficará disponível em `https://SEUAPP.vercel.app`.
+4. Deploy será feito automaticamente.
